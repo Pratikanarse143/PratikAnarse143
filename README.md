@@ -65,6 +65,13 @@ A dairy milk collection and payment management platform.
 
 - GitHub: [PratikAnarse143](https://github.com/PratikAnarse143)
 
----
+
 
 ⭐ Thanks for visiting my profile!
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=PratikAnarse143&show_icons=true&theme=tokyonight" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PratikAnarse143&layout=compact&theme=tokyonight" height="180" />
+</p>
