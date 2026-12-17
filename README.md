@@ -81,3 +81,6 @@ A dairy milk collection and payment management platform.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=PratikAnarse143&theme=tokyonight" />
 </p>
+
+
+⭐ Thanks for visiting my profile!
